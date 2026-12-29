@@ -25,6 +25,7 @@ I love working with different languages, frameworks and tools across the entire 
 
 **What am I up to?**
 
+- I'm building [Moderalist](#moderalist), a to-do list app for the web.
 - I recently designed and built version 1 of [Uposcar](#uposcar), a simple free profit/loss calculator for those using the FIFO accounting method.
 - I'm currently working on [Melimundo](#melimundo), a visa application assistant for UK citizens looking to live and work in Spain as digital nomads.
 - I'm currently deep-diving into [Bun](https://bun.sh).
@@ -45,6 +46,15 @@ Ping me a message on Twitter [@GemmaBlackUK](https://x.com/GemmaBlackUK).
 [![Roxxibox Loop](./images/roxxibox-loop.png)](https://www.youtube.com/watch?v=elTS8uGdrYs)
 
 ## Apps in the wild
+
+### Moderalist
+
+[moderalist.com](https://moderalist.com) - To-do list app. Add tasks and sub-tasks, set due dates and priorities, and see what's due today. Free in your browser, no sign-up.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6.svg?style=for-the-badge&logo=TypeScript&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D.svg?style=for-the-badge&logo=vuedotjs&logoColor=white)
+
+[![moderalist.com screenshot](./images/moderalist.png)](https://moderalist.com)
 
 ### Uposcar
 
